@@ -29,16 +29,16 @@ along with this program.  If not, see <https://www.gnu.org/licenses/>.  */
 addEventListener('unhandledrejection', event => {
     const reason = event.reason;
     alert(
-        'Unhandled rejection\n'
-        + 'Please Refresh or Close Browser And Try Again.'
+        'Unhandled rejection\n\n'
+        + 'Please close browser and try again.'
     );
 });
 
 addEventListener('error', event => {
     const reason = event.error;
     alert(
-        'Unhandled error\n'
-        + 'Please Refresh or Close Browser And Try Again.'
+        'Unhandled error\n\n'
+        + 'Please close browser and try again.'
     );
     return true;
 });
